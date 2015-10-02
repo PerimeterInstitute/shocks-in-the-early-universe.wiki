@@ -1,16 +1,10 @@
 # Shocks in the Early Universe
 
-This web site holds data about "Shocks in the Early Universe".
+This web site provides additional technical notes, data and movies related to the paper "Shocks in the Early Universe" by Ue-Li Pen and Neil Turok.
 
-## Subsection
+## Background technical notes (pdf)
 
-Here is a list of movies:
-
-- [Casablanca](https://en.wikipedia.org/wiki/Casablanca_(film))
-- Fahrenheit 451
-- 2001
-
-## Another Subsection
+## Movies
 
 This list has numbers instead of bullets
 
@@ -18,4 +12,4 @@ This list has numbers instead of bullets
 1. Dos
 1. Tres
 
-Here could be a copyright statement.
+Movies property of Ue-Li Pen and Neil Turok, all rights reserved. 
