@@ -4,10 +4,9 @@ This web site provides additional technical notes, data and movies related to th
 
 ## Papers
 
-## Background technical notes (pdf)
+[Background technical notes (pdf)](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/webnotes.pdf)
 
 ## Movies
-
 
 Movies property of Ue-Li Pen and Neil Turok, all rights reserved. 
 
