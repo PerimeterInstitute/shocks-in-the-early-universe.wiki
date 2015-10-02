@@ -1,6 +1,6 @@
 # Shocks in the Early Universe
 
-This web site provides additional technical notes, data and movies related to the papers on Shocks in the Early Universe.
+This web site provides additional technical notes, data and movies related to the papers on Shocks in the Early Universe by Ue-Li Pen, Neil Turok and collaborators.
 
 ## Papers
 
