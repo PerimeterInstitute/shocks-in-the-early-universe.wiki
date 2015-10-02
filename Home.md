@@ -11,10 +11,10 @@ This web site provides additional technical notes, data and movies related to th
 Movies property of Ue-Li Pen and Neil Turok, all rights reserved. 
 
 - [1dmovie.gif](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/1dmovie.gif)
-- [u0_2d_l4096_k256_eps_inv.05.mp4](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/u0_2d_l4096_k256_eps_inv.05.mp4)
-- [u9_2d_l4096_k256_eps_inv.05.mp4](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/u9_2d_l4096_k256_eps_inv.05.mp4)
-- [u9_lin_2d_l4096_k256_eps_inv.05.mp4](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/u9_lin_2d_l4096_k256_eps_inv.05.mp4)
-- [u9_lin_3d_l1024_k128_eps_inv.05.mp4](https://github.com/PerimeterInstitute/shocks-in-the-early-universe/blob/master/u9_lin_3d_l1024_k128_eps_inv.05.mp4)
+- [u0_2d_l4096_k256_eps_inv.05.mp4](https://youtu.be/w2XU74xxI8I)
+- [u9_2d_l4096_k256_eps_inv.05.mp4](https://youtu.be/J0zWWKDr6sM)
+- [u9_lin_2d_l4096_k256_eps_inv.05.mp4](https://youtu.be/skIXTACEu-M)
+- [u9_lin_3d_l1024_k128_eps_inv.05.mp4](https://youtu.be/6LnlTdgEZtw)
 
 ### For further information, please contact:
 
