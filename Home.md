@@ -12,6 +12,6 @@ Movies property of Ue-Li Pen and Neil Turok, all rights reserved.
 
 For further information, please contact:
 
-Job Feldbrugge jfeldbrugge@pitp.ca
-Ue-Li Pen pen@cita.utoronto.ca
-Neil Turok nturok@pitp.ca
+Job Feldbrugge jfeldbrugge@pitp.ca  
+Ue-Li Pen pen@cita.utoronto.ca  
+Neil Turok nturok@pitp.ca  
