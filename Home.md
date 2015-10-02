@@ -1,15 +1,18 @@
 # Shocks in the Early Universe
 
-This web site provides additional technical notes, data and movies related to the paper "Shocks in the Early Universe" by Ue-Li Pen and Neil Turok.
+This web site provides additional technical notes, data and movies related to the papers on Shocks in the Early Universe.
+
+## Papers
 
 ## Background technical notes (pdf)
 
 ## Movies
 
-This list has numbers instead of bullets
-
-1. Uno
-1. Dos
-1. Tres
 
 Movies property of Ue-Li Pen and Neil Turok, all rights reserved. 
+
+For further information, please contact:
+
+Job Feldbrugge jfeldbrugge@pitp.ca
+Ue-Li Pen pen@cita.utoronto.ca
+Neil Turok nturok@pitp.ca
