@@ -20,6 +20,11 @@ Movies property of Ue-Li Pen and Neil Turok, all rights reserved.
 [![u9_lin_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/skIXTACEu-M/0.jpg)](https://www.youtube.com/watch?v=skIXTACEu-M)
 - [u9_lin_3d_l1024_k128_eps_inv.05.mp4:](https://www.youtube.com/watch?v=6LnlTdgEZtw)  
 [![u9_lin_3d_l1024_k128_eps_inv.05.mp4](http://img.youtube.com/vi/6LnlTdgEZtw/0.jpg)](https://www.youtube.com/watch?v=6LnlTdgEZtw)
+- [u0_3d_l1024_k128.mp4_eps.05.mp4:](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/u0_3d_l1024_k128.mp4_eps.05.mp4)
+![u0_3d_l1024_k128.mp4_eps.05.mp4](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/u0117.gif)
+this movie shows a slice through a 1024^3 simulation with scale invariant 
+spectrum and an initial rms of 0.05.  The initial power spectrum was cut off 
+at k>128 times the fundamental.
 
 ### For further information, please contact:
 
