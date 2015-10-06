@@ -35,6 +35,11 @@ this movie shows a slice through a 1024^3 simulation with scale invariant
 spectrum and an initial rms of 0.05.  The initial power spectrum was cut off 
 at k>128 times the fundamental.
 
+- [urho_c64_i10.20.mp4:](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/urho_c64_i10.20.mp4)
+![urho_c64_i10.20.mp4](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/urho_c64_i10.20.mp4)
+
+this movie shows a slice through two 1024^3 simulations with different initial amplitudes.  The right side has epsilon=0.02, the left epsilon=0.01.  One sees the earlier development of non-linear shocks in the right panel
+
 ### For further information, please contact:
 
 - Job Feldbrugge jfeldbrugge@pitp.ca
