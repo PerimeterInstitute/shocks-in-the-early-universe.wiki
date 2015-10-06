@@ -15,7 +15,7 @@ Movies property of Ue-Li Pen and Neil Turok, all rights reserved.
 - [u0_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=w2XU74xxI8I)  
 [![u0_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/w2XU74xxI8I/0.jpg)](https://www.youtube.com/watch?v=w2XU74xxI8I)
 
-T00 in 2-D simulation. Simulation on 4096^2 grid cells, scale invariant initial conditions, epsilon=0.01, initial power cut off at 256 times the fundamental mode.  This resolves all initial waves with at least 16 grid cells.
+T00 in 2-D simulation. Simulation on 4096^2 grid cells, scale invariant initial conditions, epsilon=0.02, initial power cut off at 256 times the fundamental mode.  This resolves all initial waves with at least 16 grid cells.
 
 - [u9_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=J0zWWKDr6sM)  
 [![u9_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/J0zWWKDr6sM/0.jpg)](https://www.youtube.com/watch?v=J0zWWKDr6sM)
@@ -32,13 +32,13 @@ T00 in 2-D simulation. Simulation on 4096^2 grid cells, scale invariant initial 
 - [u0_3d_l1024_k128.mp4_eps.05.mp4:](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/u0_3d_l1024_k128.mp4_eps.05.mp4)
 ![u0_3d_l1024_k128.mp4_eps.05.mp4](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/u0117.gif)
 this movie shows a slice through a 1024^3 simulation with scale invariant 
-spectrum and an initial rms of 0.05.  The initial power spectrum was cut off 
+spectrum and an initial rms of 0.02.  The initial power spectrum was cut off 
 at k>128 times the fundamental.
 
 - [urho_c64_i10.20.mp4:](https://www.youtube.com/watch?v=79OOz6YaaKs)
 [![urho_c64_i10.20.mp4](http://img.youtube.com/vi/79OOz6YaaKs/0.jpg)](https://www.youtube.com/watch?v=79OOz6YaaKs)
 
-this movie shows a slice through two 1024^3 simulations with different initial amplitudes.  The right side has epsilon=0.02, the left epsilon=0.01.  One sees the earlier development of non-linear shocks in the right panel
+this movie shows a slice through two 1024^3 simulations with different initial amplitudes.  The right side has epsilon=0.04, the left epsilon=0.02.  One sees the earlier development of non-linear shocks in the right panel
 
 ### For further information, please contact:
 
