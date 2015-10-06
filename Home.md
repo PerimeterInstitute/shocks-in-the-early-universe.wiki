@@ -15,7 +15,7 @@ Movies property of Ue-Li Pen and Neil Turok, all rights reserved.
 - [u0_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=w2XU74xxI8I)  
 [![u0_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/w2XU74xxI8I/0.jpg)](https://www.youtube.com/watch?v=w2XU74xxI8I)
 
-T00 in 2-D simulation.
+T00 in 2-D simulation. Simulation on 4096^2 grid cells, scale invariant initial conditions, epsilon=0.01, initial power cut off at 256 times the fundamental mode.  This resolves all initial waves with at least 16 grid cells.
 
 - [u9_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=J0zWWKDr6sM)  
 [![u9_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/J0zWWKDr6sM/0.jpg)](https://www.youtube.com/watch?v=J0zWWKDr6sM)
