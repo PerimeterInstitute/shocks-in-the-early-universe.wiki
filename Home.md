@@ -20,10 +20,13 @@ T00 in 2-D simulation.
 - [u9_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=J0zWWKDr6sM)  
 [![u9_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/J0zWWKDr6sM/0.jpg)](https://www.youtube.com/watch?v=J0zWWKDr6sM)
 
-(grad T00)^2 in 2-D simulation
 
 - [u9_lin_2d_l4096_k256_eps_inv.05.mp4:](https://www.youtube.com/watch?v=skIXTACEu-M)  
 [![u9_lin_2d_l4096_k256_eps_inv.05.mp4](http://img.youtube.com/vi/skIXTACEu-M/0.jpg)](https://www.youtube.com/watch?v=skIXTACEu-M)
+
+(grad T00)^2 in 2-D simulation.  The gradient serves as a proxy for shock fronts.
+
+
 - [u9_lin_3d_l1024_k128_eps_inv.05.mp4:](https://www.youtube.com/watch?v=6LnlTdgEZtw)  
 [![u9_lin_3d_l1024_k128_eps_inv.05.mp4](http://img.youtube.com/vi/6LnlTdgEZtw/0.jpg)](https://www.youtube.com/watch?v=6LnlTdgEZtw)
 - [u0_3d_l1024_k128.mp4_eps.05.mp4:](https://github.com/uelipen/shocks-in-the-early-universe/blob/master/u0_3d_l1024_k128.mp4_eps.05.mp4)
