@@ -23,13 +23,15 @@ T00 in 2-D simulation. Simulation on 4096^2 grid cells, scale invariant initial 
 (grad T00)^2 in 2-D simulation.  The gradient serves as a proxy for shock fronts.
 
 
-- [u9_lin_3d_l1024_k128_eps_inv.05.mp4:](https://www.youtube.com/watch?v=6LnlTdgEZtw)  
-[![u9_lin_3d_l1024_k128_eps_inv.05.mp4](http://img.youtube.com/vi/6LnlTdgEZtw/0.jpg)](https://www.youtube.com/watch?v=6LnlTdgEZtw)
 - [u0_3d_l1024_k128.mp4_eps.05.mp4:](https://www.youtube.com/watch?v=ux3XgHISQP0)
 [![u0_3d_l1024_k128.mp4_eps.05.mp4](http://img.youtube.com/vi/ux3XgHISQP0/0.jpg)](https://www.youtube.com/watch?v=ux3XgHISQP0)
 this movie shows a slice through a 1024^3 simulation with scale invariant 
 spectrum and an initial rms of 0.02.  The initial power spectrum was cut off 
 at k>128 times the fundamental.
+
+- [u9_lin_3d_l1024_k128_eps_inv.05.mp4:](https://www.youtube.com/watch?v=6LnlTdgEZtw)  
+[![u9_lin_3d_l1024_k128_eps_inv.05.mp4](http://img.youtube.com/vi/6LnlTdgEZtw/0.jpg)](https://www.youtube.com/watch?v=6LnlTdgEZtw)
+density gradient in same simulation
 
 - [urho_c64_i10.20.mp4:](https://www.youtube.com/watch?v=79OOz6YaaKs)
 [![urho_c64_i10.20.mp4](http://img.youtube.com/vi/79OOz6YaaKs/0.jpg)](https://www.youtube.com/watch?v=79OOz6YaaKs)
